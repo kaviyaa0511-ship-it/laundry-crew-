@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Laundry Crew makes laundry day simple with convenient washing, drying and folding services.">
+  <title>Laundry Crew | Fresh clothes, less hassle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Laundry Crew home">
+        <span class="brand-mark">🧺</span><span>Laundry Crew</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a><a href="#booking">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#booking">Book a service</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">✨ YOUR CLOTHES, OUR CARE</span>
+          <h1>Fresh clothes.<br><span>Less hassle.</span></h1>
+          <p class="hero-copy">Laundry day just got easier. Laundry Crew brings simple, convenient laundry care into your routine, so you can spend more time on what matters.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book your laundry <span>→</span></a>
+            <a class="btn btn-light" href="#services">Explore services</a>
+          </div>
+          <p class="hero-note">A cleaner routine starts with one simple step.</p>
+        </div>
+        <div class="hero-art" aria-label="Illustration of fresh laundry">
+          <div class="float-tag tag-one">🌿 Fresh & cared for</div>
+          <div class="laundry-card">
+            <div class="laundry-scene"><span class="scene-emoji">🧺</span></div>
+            <div class="card-caption"><div><strong>Freshness delivered</strong><small>Care in every wash</small></div><span class="fresh-pill">READY TO GO ✓</span></div>
+          </div>
+          <div class="float-tag tag-two">💧 Clean starts here</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">WHAT WE DO</span>
+          <h2>Laundry care made simple</h2>
+          <p>Choose the care your clothes need. These are sample services you can customize for your project.</p>
+        </div>
+        <div class="services">
+          <article class="service-card"><div class="service-icon">🫧</div><h3>Wash & Care</h3><p>Everyday laundry cleaned with care to help your clothes feel fresh and ready to wear.</p></article>
+          <article class="service-card"><div class="service-icon">🌬️</div><h3>Drying</h3><p>A convenient drying service that helps make laundry day easier in every season.</p></article>
+          <article class="service-card"><div class="service-icon">👕</div><h3>Fold & Finish</h3><p>Neatly folded clothes, organized and ready to go back into your wardrobe.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">THREE EASY STEPS</span><h2>How Laundry Crew works</h2><p>A simple process designed to make laundry less of a task.</p></div>
+        <div class="steps">
+          <div class="step"><div class="step-number">01</div><h3>Choose a service</h3><p>Select the laundry service that suits your needs.</p></div>
+          <div class="step"><div class="step-number">02</div><h3>Send a request</h3><p>Share your details and preferred service through the booking form.</p></div>
+          <div class="step"><div class="step-number">03</div><h3>Enjoy the freshness</h3><p>Our team can confirm the details and help you with the next steps.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-visual" aria-hidden="true">🧺</div>
+        <div class="about-copy">
+          <span class="eyebrow">ABOUT LAUNDRY CREW</span>
+          <h2>More time for life. Less time on laundry.</h2>
+          <p>Laundry Crew is built around one simple idea: laundry care should be convenient and easy to understand. Our goal is to make the process smoother with clear services, simple requests and helpful support.</p>
+          <div class="checks"><div class="check"><span>✓</span>Simple booking</div><div class="check"><span>✓</span>Convenient services</div><div class="check"><span>✓</span>Clothes handled with care</div><div class="check"><span>✓</span>Friendly support</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy">
+          <span class="eyebrow">LET'S GET STARTED</span>
+          <h2>Ready for an easier laundry day?</h2>
+          <p>Send a service request using the form. Add your real contact details and service area before publishing the website.</p>
+          <div class="contact-points"><div>📍 Service area: <strong>Update with your location</strong></div><div>📞 Phone: <strong>+91 XXXXX XXXXX</strong></div><div>✉️ Email: <strong>hello@laundrycrew.example</strong></div></div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <h3>Request a service</h3>
+          <div class="form-grid">
+            <div class="field"><label for="customerName">Your name</label><input id="customerName" name="name" placeholder="Enter your name" required></div>
+            <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Enter phone number" required></div>
+            <div class="field"><label for="service">Choose a service</label><select id="service" name="service" required><option value="">Select service</option><option>Wash & Care</option><option>Drying</option><option>Fold & Finish</option><option>Complete Laundry Care</option></select></div>
+            <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
+            <div class="field full"><label for="notes">Additional details</label><textarea id="notes" name="notes" placeholder="Tell us what you need (optional)"></textarea></div>
+          </div>
+          <button class="btn btn-primary form-submit" type="submit">Submit request →</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner"><div><strong>🧺 Laundry Crew</strong> · Fresh clothes, less hassle.</div><div>© <span id="year"></span> Laundry Crew. All rights reserved.</div></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
